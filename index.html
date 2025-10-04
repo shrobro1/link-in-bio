@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html>
   <head>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"></script>
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans|Raleway:300,400" rel="stylesheet">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -13,11 +15,17 @@
         padding-top: 40px;
         padding-bottom: 40px;
         background: linear-gradient(150deg, #f9f9f9, #d4dad6, #afbbb6, #8b9d9b, #698083, #49636f, #2c475c, #142b4e); /* made at https://learnui.design/tools/gradient-generator.html */;
+        font-family: 'Raleway', sans-serif;
+        font-size: 15px;
+      }
+      a{
+        color: black
       }
       .avatar-image {
         width: 128px;
         height: 128px;
-        object-fit: contain;
+        object-fit: cover;
+        border-radius: 128px;
         
       }
       .thumbnails {
@@ -29,9 +37,11 @@
         background-color: white;
         border-radius: 10px;
         padding: 5px;
-        margin: 5px;
+        margin: 10px;
         display: flex;
         align-items: center;
+        padding-right: 53px;
+        box-shadow: 0px 4px 8px 0px black;
       }
       .main-container{
         max-width: 640px;
@@ -45,6 +55,8 @@
       .name-row {
         margin-bottom: 30px;
         text-align: center;
+        font-family: 'Open Sans', sans-serif;
+        font-size: 44px;
       }
 
       .social-icons-row {
@@ -62,7 +74,7 @@
     <div class="main-container">
 
       <div class="image-row">
-        <img class="avatar-image" src="thumbnails/apple_logo.svg" alt="Apple Logo">
+        <img class="avatar-image" src="thumbnails/steve_jobs.jpg" alt="Apple Logo">
       </div>
 
       <div class="name-row">
@@ -71,13 +83,13 @@
 
       <div class="social-icons-row">
         <a href="https://www.apple.com/" target="_blank">
-          Apple Website
+          <i class="fa-brands fa-apple"></i> Apple Website
         </a>
         <a href="https://en.wikipedia.org/wiki/Steve_Jobs" target="_blank">
-          About Me
+         <i class="fa-brands fa-wikipedia-w"></i> About Me
         </a>
         <a href="https://www.youtube.com/@Apple" target="_blank">
-          Latest Updates
+          <i class="fa-brands fa-youtube"></i> Latest Updates
         </a>
       </div>
 
